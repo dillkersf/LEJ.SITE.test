@@ -1,0 +1,125 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { font-family: Arial, Helvetica, sans-serif; }
+
+    header {
+      background: #2d7a2d;
+      display: flex;
+      align-items: center;
+      padding: 0 32px;
+      gap: 32px;
+    }
+
+    .logo {
+     
+      color: #1a4f1a;
+      text-align: center;
+      padding: 20px 10px;
+      border-radius: 4px;
+      text-decoration: none;
+      display: block;
+      margin: 10px 0;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 22px 16px;
+    }
+
+    nav a:hover { background: rgba(255,255,255,0.1); }
+
+    nav a.donate {
+      background: #602222;
+      color: #ffffff;
+      border-radius: 4px;
+      padding: 10px 20px;
+      margin-left: auto;
+    }
+
+    nav a.donate:hover { background: #e0b430; }
+
+    .hero-image {
+    width: 100%;
+
+    object-fit: cover;
+    display: block;
+    
+}
+
+.hero-image2 {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Logo overlaps the header */
+.logo {
+    position: absolute;
+    top: -20px;      /* extend above header */
+    left: 20px;
+    width: 180px;
+    z-index: 10;
+}
+
+/* Reserve room for logo */
+nav {
+    margin-left: 160px;  /* logo width + padding */
+    display: flex;
+    gap: 2rem;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    margin-top: 0px; /* adjust until logo overlaps nicely */}
+
+.angle-divider {
+    position: relative;
+    margin-top: -120px;   /* pull onto hero */
+    z-index: 2;
+}
+
+.angle-divider img {
+    display: block;
+    width: 100%;
+}
+
+.green-section {
+    background: #2d7a2d;
+    color: white;
+    padding: 100px 40px;
+    margin-top: -5px; /* prevents tiny gaps */
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+}
+
+.content-section {
+    width: 100%;
+    max-width: 2000px;
+    margin: -100px auto;
+}
